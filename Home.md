@@ -1,7 +1,7 @@
 # Sub-SBML
 
 ## Create SBML Models Using Simple Commands, Interconnection of SBML Models, and Interaction Modeling in Biomolecular Circuits
-The Sub-SBML toolbox can be used to do the modeling and simulation of various interactions that commonly occur in biocircuits. The different kinds of Interactions in a biomolecular system could be when some species acivate/repress the expression of some other species. It is also very common to have species which are shared among different subsystems. This Python toolbox can be used to effectively model such interactions and simulate models with resource sharing and other user defined connections. It can also be used to create new SBML models from scratch using simple commands. 
+Sub-SBML is a Python based toolbox to create, edit, combine, and model interactions among multiple SBML models. Sub-SBML works with a “subsystem” architecture of modeling where a single SBML model can be contained within a subsystem. Three major functionalities are developed in Sub-SBML that take advantage of this subsystem framework of modeling –  creating subsystems, combining multiple subsystems, and modeling interactions such as transport of molecules and input-output relationships among multiple subsystems. 
 
 ## Table Of Contents
 [Installation](https://github.com/BuildACell/subsbml/wiki/Installation)
