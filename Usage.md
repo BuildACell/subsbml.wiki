@@ -20,6 +20,9 @@ jupyter notebook
 
 Click on the `tutorial_interconnection.ipynb` file to open the jupyter notebook and press Shift + Enter to run the cells.
 
+### Interaction Modeling
+Tutorial coming soon....until then working code is available on the repository. 
+
 ### Creating new SBML models using simple commands
 See the [Enzymatic_Reaction_Tutorial.ipynb](https://github.com/BuildACell/subsbml/blob/master/tutorials/Enzymatic%20Reaction%20SBML%20model.ipynb) for a quick tutorial on how to create models easily using Sub-SBML. 
 
