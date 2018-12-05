@@ -25,7 +25,7 @@ pythonw filename.py
 ## Sub-SBML installation
 4. Clone the Github repository of `subsbml`. If you have [`git`](https://git-scm.com/download/win) installed, then simply run `git clone https://github.com/BuildACell/subsbml.git` from the directory where you want to install `subsbml`. If not, download a zip of the repository using this [download link](https://github.com/BuildACell/subsbml/archive/master.zip) and simply extract to the directory where you want to install `subsbml`. 
 
-5. `cd` to the `subsbml` installed folder from the above step. From this directory, run `pip install .` or `python setup.py install` if `pip` is not installed. This will install the `subsbml` package and add it to the packages path for your Python (in site-packages). You are now ready to use `subsbml`! Just write `from subsbml import *` in whatever Python file you want. Head on over to the [Wiki/Usage](https://github.com/buildacell/subsbml/wiki/Usage) to refer to some common usage examples for the package. 
+5. `cd` to the `subsbml` installed folder from the above step. From this directory, run `pip install .` or `python setup.py install` if `pip` is not installed. This will install the `subsbml` package and add it to the packages path for your Python (in site-packages). 
 
 ## Dependencies
 To install all (and some extra, but useful) dependencies, simply run `python -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose`. However, if you prefer to install each dependency separately and only the mandatory ones then install the following
@@ -41,6 +41,9 @@ Although, most of `subsbml` features concern with composing SBML files but it al
 2. `bioscrape` - Deterministic simulations - Go to this [link](https://github.com/ananswam/bioscrape/wiki/Installation) to install. 
 3. `bioscrape` - Stochastic simulations - Refer to the [documentation](https://github.com/ananswam/bioscrape/blob/master/examples/examples.ipynb) to learn how to run stochastic simulations using `bioscrape`
 4. COPASI (deterministic and stochastic simulations) - Support with `subsbml` coming soon! 
+
+## Get Started
+You are now ready to use `subsbml`! Just write `from subsbml import *` in whatever Python file you want to use the package features. Head on over to the [Wiki/Usage](https://github.com/buildacell/subsbml/wiki/Usage) to refer to some common usage examples for the package. 
 
 ## Help and support 
 
